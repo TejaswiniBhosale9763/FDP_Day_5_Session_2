@@ -1,0 +1,12 @@
+<!-- Project-only Maven settings: download straight from Maven Central.
+     Used instead of ~/.m2/settings.xml so this kit works on any machine.
+     Your global ~/.m2/settings.xml is NOT changed. -->
+<settings>
+  <mirrors>
+    <mirror>
+      <id>central-direct</id>
+      <mirrorOf>*</mirrorOf>
+      <url>https://repo.maven.apache.org/maven2</url>
+    </mirror>
+  </mirrors>
+</settings>
